@@ -4,9 +4,7 @@
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shauryaman-sawai-1a4969289/) 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shaurya_sawai_)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=white)]((https://shauryasawai.github.io/MY-WEB/))
-[![Profile Views](https://visitcount.itsvg.in/api?id=shauryasawai&icon=0&color=0)](https://visitcount.itsvg.in)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=white)](https://shauryasawai.github.io/MY-WEB/)
 </div>
 
 ---
