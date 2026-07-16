@@ -1,27 +1,57 @@
 # 👋 Hello, I'm Shauryaman Sawai!
 
 <div align="center">
-  
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shauryaman-sawai-1a4969289/) 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shaurya_sawai_)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=white)](https://shauryasawai.github.io/MY-WEB/)
+
 </div>
 
 ---
 
 ## 🎓 About Me
 
-I'm a **Full Stack Developer** and **ML Engineer** currently pursuing my **B.Tech-M.Tech Dual Degree in Ceramic Engineering** at the **National Institute of Technology, Rourkela**. With **9+ months of hands-on experience**, I specialize in building scalable web platforms, implementing machine learning solutions, and creating data-driven applications that deliver real impact.
+I'm a **Full Stack Developer**, **ML Engineer**, and **AI/Business Strategy** enthusiast currently pursuing my **B.Tech–M.Tech Dual Degree** at the **National Institute of Technology, Rourkela**. I build scalable web platforms, ship production-grade AI applications, and turn data into decisions, from ML forecasting models to KPI dashboards that surface real cost savings.
 
-### What Defines My Work:
+I work equally well in code and in the business context around it: I've built LLM and RAG pipelines, led analytics teams, and sat in a Founder's Office translating data into strategy.
+
+### What Defines My Work
+
 - 🚀 **60% efficiency improvements** through optimized data pipelines and ML models
 - 📊 **15,000+ data samples** processed for production-grade ML training
-- 🎯 **92% entity extraction accuracy** in NLP-powered resume parsing systems
-- 💡 **87% accuracy** in emotional state detection for AI mental health platforms
-- 🔧 End-to-end development from **API design** to **cloud deployment**
+- 🎯 **92% entity-extraction accuracy** in NLP-powered resume parsing
+- 💡 **87% accuracy** in emotional-state detection for an AI mental-health platform
 - 🤝 Leading cross-functional teams as **Director of Analytics at AnC**
+- 🔧 End-to-end delivery from **API design** to **cloud deployment**
 
-I thrive on solving complex problems through code and data, whether it's building enterprise CRM systems handling **$10M+ portfolios** or developing GenAI solutions that generate hundreds of AI-powered content pieces.
+---
+
+## 🛠️ Featured Projects
+
+### 📊 Frido Logistics KPI Dashboard · *Used by Frido's internal team*
+Internal analytics dashboard giving leadership real time visibility into logistics operations. Tracks core KPIs like on time delivery, RTO rate, cost per shipment, carrier performance, and SLA breaches, with automated invoice reconciliation that surfaces cost leakages and recovers margin.
+`Python` · `BigQuery` · `Power BI` · `Pandas` · `KPI Reporting` · `Data Pipelines`
+
+### 🧠 GenAI Hotel Content Engine · *BookingJini* 🥇 *March Cohort Winner*
+Automated hotel content generation using **LLMs** and **prompt engineering**, producing hundreds of AI-generated content pieces.
+`Python` · `OpenAI` · `LangChain` · `Prompt Engineering`
+
+### 🌪️ Real-Time Disaster Management System · 🥈 *ML4E 'AI' Hackathon (2nd Place)*
+ML-powered platform for real-time disaster response and resource routing.
+`Python` · `scikit-learn` · `Pandas` · `Real-Time Data`
+
+### 📄 NLP Resume Parser
+Entity-extraction engine hitting **92% accuracy** for structured resume data.
+`Python` · `HuggingFace` · `NLP` · `spaCy`
+
+### 💙 AI Mental-Health Platform
+Emotional-state detection reaching **87% accuracy** to power supportive, adaptive experiences.
+`PyTorch` · `NLP` · `Sentiment Analysis`
+
+### 💰 Enterprise CRM System
+CRM handling **$10M+ portfolios** with scalable architecture and clean API design.
+`Django` · `PostgreSQL` · `REST APIs`
 
 ---
 
@@ -57,6 +87,7 @@ I thrive on solving complex problems through code and data, whether it's buildin
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge&logo=openai&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-121212.svg?style=for-the-badge&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-121212.svg?style=for-the-badge&logoColor=white)
 
 ### **Databases & Backend**
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -65,6 +96,9 @@ I thrive on solving complex problems through code and data, whether it's buildin
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Vector_DB-000000?style=for-the-badge&logo=pinecone&logoColor=white)
+![Vector Embeddings](https://img.shields.io/badge/Vector_Embeddings-4B0082?style=for-the-badge&logo=openai&logoColor=white)
 
 ### **Cloud & DevOps**
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -87,29 +121,17 @@ I thrive on solving complex problems through code and data, whether it's buildin
 
 ---
 
-## 🏆 Achievements & Leadership
+## 📊 Business Analysis & Strategy
 
-🎯 **Director of Analytics @ AnC** - Leading data-driven initiatives across **5+ cross-functional teams**
+Beyond engineering, I turn data into business decisions. In a Founder's Office setting I built AI driven sales forecasting models, logistics KPI dashboards, and automated invoice reconciliation to surface cost leakages, alongside carrier performance analysis and strategic technology partnerships.
 
-🥇 **March Cohort Winner (BookingJini)** - Developed GenAI solution for automated hotel content generation
+`Sales Forecasting` · `KPI Dashboards` · `Cost Optimization` · `Invoice Reconciliation` · `Carrier & Logistics Analysis` · `Market & Competitive Research` · `Business Intelligence` · `Strategic Partnerships` · `Data Storytelling`
 
-🥈 **2nd Place @ ML4E's 'AI' Hackathon** - Built real-time disaster management project using ML algorithms
-
-🎪 **NIT Rourkela Tech Fest** - Designed platform for **1,000+ participants** with seamless registration and real-time updates
-
----
-
-## 📈 GitHub Performance
-
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shauryasawai&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shauryasawai&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=10)
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=shauryasawai&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=2&column=4)
-
-</div>
+- 🔮 Built AI driven forecasting models for omnichannel sales to sharpen demand planning
+- 📉 Automated invoice reconciliation to surface cost leakages and recover margin
+- 📊 Designed logistics KPI dashboards giving leadership real time operational visibility
+- 🚚 Analyzed carrier performance to improve efficiency and inform shipping decisions
+- 🤝 Negotiated strategic technology partnerships with AI and SaaS providers
 
 ---
 
@@ -119,8 +141,9 @@ I thrive on solving complex problems through code and data, whether it's buildin
 expertise = {
     "Web Development": ["Full Stack", "RESTful APIs", "Microservices", "SaaS Platforms"],
     "Machine Learning": ["NLP", "Computer Vision", "Supervised/Unsupervised Learning", "Model Optimization"],
-    "Generative AI": ["LLMs", "Prompt Engineering", "Content Generation", "Sentiment Analysis"],
+    "Generative AI": ["LLMs", "RAG Pipelines", "Prompt Engineering", "Content Generation", "Sentiment Analysis"],
     "Data Engineering": ["ETL Pipelines", "Data Preprocessing", "Feature Engineering", "Statistical Analysis"],
+    "Business Strategy": ["Sales Forecasting", "KPI Dashboards", "Cost Optimization", "Partnerships"],
     "Cloud & DevOps": ["CI/CD Pipelines", "Containerization", "Cloud Deployment", "Scalable Architecture"],
     "Analytics": ["Business Intelligence", "Interactive Dashboards", "A/B Testing", "Cohort Analysis"]
 }
@@ -130,26 +153,25 @@ expertise = {
 
 ## 🤝 Let's Connect!
 
-I'm always excited to collaborate on innovative projects, discuss technology trends, or explore opportunities in **full stack development**, **machine learning**, and **data analytics**. Whether you're working on cutting-edge AI solutions or building scalable web applications, let's connect!
+I'm always excited to collaborate on innovative projects, discuss technology trends, or explore opportunities in **full stack development**, **machine learning**, **generative AI**, and **data-driven strategy**. Whether you're building AI solutions or scalable web applications, let's connect!
 
 - 📫 **Email:** sawaisushil@gmail.com
 - 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shauryaman-sawai-1a4969289/)
 - 📱 **Instagram:** [Follow my journey](https://instagram.com/shaurya_sawai_)
-- 🔍 **Explore my repositories** and star the ones you find interesting!
-- 🌟 **Open to:** Internships, Full-time roles, Freelance projects, Open source collaborations
+- 🌟 **Open to:** Internships, Full-time roles, Freelance projects, Open-source collaborations
 
 ---
 
 <div align="center">
-  
+
 ### 💭 "The best way to predict the future is to invent it." – Alan Kay
 
 **Thanks for visiting! Let's build something extraordinary together! 🚀**
 
-![Coding](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;ML+Engineer;Data+Science+Enthusiast;Always+Learning+%F0%9F%93%9A)
+![Coding](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;ML+Engineer;GenAI+%2B+RAG;Data-Driven+Strategy;Always+Learning+%F0%9F%93%9A)
 
 </div>
 
 ---
 
-<sub>© 2025 Shauryaman Sawai | Crafted with 💙 and ☕</sub>
+<sub>© 2026 Shauryaman Sawai | Crafted with 💙 and ☕</sub>
